@@ -1,5 +1,23 @@
 [
   {
+    "id": "STX-MXSKEQATM50K",
+    "status": "awaiting_deposit",
+    "from": "usdt_eth",
+    "to": "zec",
+    "send": 0.01,
+    "receive": 0.00001521,
+    "feeBps": 125,
+    "feeUsd": 0,
+    "rate": 0.00152133,
+    "priceFromUsd": 0.998842,
+    "priceToUsd": 648.35,
+    "eta": "15-60 minutes after deposit confirms",
+    "destination": "t111111111111111111111111111111111",
+    "refund": "0xBDA164CAE9e0556a0A51EAF44066565c220c2b10",
+    "depositAddress": "0xF6B7717E1B794bd39B1C09c6D1E471F3DF4464A3",
+    "createdAt": "2026-12-18T05:45:59.717Z"
+  },
+  {
     "id": "STX-MXSKEP0UWX2K",
     "status": "awaiting_deposit",
     "from": "usdt_eth",
