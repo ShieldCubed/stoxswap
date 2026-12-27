@@ -1,5 +1,23 @@
 [
   {
+    "id": "STX-MY5YFTXWYI1E",
+    "status": "awaiting_deposit",
+    "from": "xrp",
+    "to": "btc",
+    "send": 1433,
+    "receive": 0.02282006,
+    "feeBps": 125,
+    "feeUsd": 14.4,
+    "rate": 0.00001592,
+    "priceFromUsd": 0.80391,
+    "priceToUsd": 49851,
+    "eta": "15-60 minutes after deposit confirms",
+    "destination": "bc1qsmlq49z42fsa84mm3y33c5l4cr2j8h79puluhs",
+    "refund": "rZG5NRtbasDYA7Wmf44MHQLCEvhbPqTfY",
+    "depositAddress": "rwJYcpBAKGa79RMUNgeGhjTu6ZTwemTdAr",
+    "createdAt": "2026-12-27T14:39:46.004Z"
+  },
+  {
     "id": "STX-MY5YDENPMBXG",
     "status": "awaiting_deposit",
     "from": "trx",
